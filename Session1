@@ -1,0 +1,1802 @@
+. Introduction to Computer Networks
+A Computer Network is a collection of interconnected devices that communicate and share resources such as files, printers, applications, and internet access.
+Advantages of Computer Networks
+•	Resource Sharing
+•	Fast Communication
+•	Data Sharing
+•	Cost Reduction
+•	Centralized Management
+Types of Networks
+Computer networks are classified based on the geographical area they cover.
+1. PAN (Personal Area Network)
+A Personal Area Network (PAN) is the smallest type of network that connects devices around a single person.
+Features
+•	Covers a few meters (typically 1–10 m) 
+•	Used for personal devices 
+•	Easy to set up 
+Examples
+•	Bluetooth connection between a phone and earbuds 
+•	Smartwatch connected to a smartphone 
+•	Wireless keyboard connected to a computer 
+Advantages
+•	Low cost 
+•	Simple configuration 
+•	Portable 
+Disadvantages
+•	Very limited range 
+•	Lower data transfer speed compared to larger networks 
+________________________________________
+2. LAN (Local Area Network)
+A Local Area Network (LAN) connects devices within a limited geographical area such as a home, office, school, or laboratory.
+Features
+•	Covers a small area 
+•	High data transfer speed 
+•	Usually owned by a single organization 
+Examples
+•	Computer lab network in a college 
+•	Office network 
+•	Home Wi-Fi network 
+Advantages
+•	Fast communication 
+•	Resource sharing (printers, files, internet) 
+•	Easy management 
+Disadvantages
+•	Limited coverage area 
+•	Requires maintenance 
+________________________________________
+3. MAN (Metropolitan Area Network)
+A Metropolitan Area Network (MAN) connects multiple LANs across a city or metropolitan area.
+Features
+•	Covers a city or large campus 
+•	Larger than LAN, smaller than WAN 
+•	High-speed connectivity 
+Examples
+•	City-wide cable TV network 
+•	University campuses spread across a city 
+•	Government networks connecting different offices 
+Advantages
+•	Connects multiple LANs 
+•	Faster communication across a city 
+Disadvantages
+•	More expensive than LAN 
+•	Complex management 
+________________________________________
+4. WAN (Wide Area Network)
+A Wide Area Network (WAN) connects networks over very large geographical areas such as countries or continents.
+Features
+•	Covers large distances 
+•	Uses public and private communication links 
+•	Connects multiple MANs and LANs 
+Examples
+•	The Internet 
+•	Bank networks connecting branches worldwide 
+•	Global company networks 
+Advantages
+•	Global connectivity 
+•	Supports remote access 
+Disadvantages
+•	Higher cost 
+•	More security concerns 
+•	Lower speed compared to LAN 
+________________________________________
+Comparison Table
+Network Type	Full Form	Coverage Area	Example
+PAN	Personal Area Network	Few meters	Bluetooth devices
+LAN	Local Area Network	Building/Campus	School computer lab
+MAN	Metropolitan Area Network	City	City-wide network
+WAN	Wide Area Network	Country/World	Internet
+Easy Memory Trick
+📱 PAN → Person
+🏠 LAN → Local Building
+🏙️ MAN → Metropolitan City
+🌍 WAN → Whole World
+Coverage Order:
+PAN < LAN < MAN < WAN ✅
+explain also with the help of real lif exaple
+Types of Networks with Real-Life Examples
+Think of networks as roads connecting people and places. The bigger the area covered, the larger the network type.
+________________________________________
+1. PAN (Personal Area Network)
+A PAN connects devices that belong to one person and are located very close to each other.
+Real-Life Example
+Imagine you are walking with:
+•	A smartphone 📱 
+•	Bluetooth earbuds 🎧 
+•	Smartwatch ⌚ 
+Your phone is connected to both the earbuds and smartwatch using Bluetooth. This small network around you is a PAN.
+Characteristics
+•	Range: 1–10 meters 
+•	Personal use 
+•	Usually uses Bluetooth, USB, or Wi-Fi Direct 
+Other Examples
+•	Laptop connected to a wireless mouse 
+•	Phone connected to a Bluetooth speaker 
+________________________________________
+2. LAN (Local Area Network)
+A LAN connects devices within a small area such as a home, office, school, or building.
+Real-Life Example
+Suppose your college has:
+•	50 computers in a lab 
+•	1 printer 
+•	1 Wi-Fi router 
+All computers can access the printer and internet through the same network. This is a LAN.
+Characteristics
+•	Covers a building or campus 
+•	High speed 
+•	Privately owned 
+Other Examples
+•	Home Wi-Fi network 
+•	Office network 
+•	Cyber café network 
+________________________________________
+3. MAN (Metropolitan Area Network)
+A MAN connects multiple LANs across a city.
+Real-Life Example
+Consider a university with:
+•	Main campus in one part of the city 
+•	Engineering campus in another area 
+•	Medical campus somewhere else 
+All campuses are connected through a single network. This city-wide network is a MAN.
+Characteristics
+•	Covers a city 
+•	Connects multiple LANs 
+•	High-speed fiber connections are often used 
+Other Examples
+•	City-wide cable TV network 
+•	Government offices connected across a city 
+________________________________________
+4. WAN (Wide Area Network)
+A WAN connects networks over countries or continents.
+Real-Life Example
+When you open YouTube or Google:
+1.	Your device connects to your home LAN. 
+2.	Your ISP forwards the request. 
+3.	The request travels through many networks worldwide. 
+4.	It reaches Google's servers located far away. 
+This worldwide network is a WAN.
+Characteristics
+•	Covers very large areas 
+•	Connects LANs and MANs 
+•	Uses satellites, fiber optics, and leased lines 
+Other Examples
+•	Internet 🌍 
+•	Banking networks connecting branches across India 
+•	Global company networks 
+________________________________________
+Easy Story to Remember
+Imagine you are studying in your room:
+PAN
+Your phone is connected to your smartwatch and earbuds.
+➡️ PAN
+LAN
+Your phone, laptop, and printer are connected to your home's Wi-Fi.
+➡️ LAN
+MAN
+Your school's different branches across the city are connected together.
+➡️ MAN
+WAN
+Your school accesses Google servers located in another country through the Internet.
+➡️ WAN
+________________________________________
+Quick Comparison
+Network	Real-Life Example	Coverage
+PAN	Phone + Earbuds	Few meters
+LAN	Home Wi-Fi / College Lab	Building
+MAN	University campuses across a city	City
+WAN	Internet / Bank network	Country to World
+Memory Trick
+👤 PAN = One Person
+🏠 LAN = One Building
+🏙️ MAN = One City
+🌍 WAN = Whole World
+Coverage: PAN → LAN → MAN → WAN ✅
+2. Networking Devices
+Networking devices are hardware devices used to connect computers and other devices in a network and enable communication between them.
+________________________________________
+1. Router
+A Router is a networking device that connects different networks and forwards data packets from one network to another using IP addresses.
+Real-Life Example
+Imagine you want to send a parcel from Haryana to Mumbai.
+•	The post office checks the destination address. 
+•	It decides the best route for the parcel. 
+Similarly, a router checks the IP address of data and decides the best path to send it.
+How It Works
+When you open Google:
+1.	Your laptop sends a request. 
+2.	The router receives the request. 
+3.	The router forwards it to your ISP. 
+4.	The request travels through the Internet. 
+5.	Google's server sends the response back. 
+Functions of a Router
+•	Connects LAN to the Internet 
+•	Routes packets between networks 
+•	Assigns IP addresses (DHCP) 
+•	Provides basic security 
+Example Devices
+•	Home Wi-Fi Router 
+•	Office Router 
+Diagram
+Laptop
+   |
+   |
+Router
+   |
+Internet
+   |
+Google Server
+Advantages
+✔ Connects multiple networks
+✔ Internet sharing
+✔ Traffic management
+✔ Security features
+Disadvantages
+✘ More expensive than switches
+✘ Slightly slower due to routing decisions
+________________________________________
+2. Switch
+A Switch is a networking device that connects multiple devices within the same network and forwards data using MAC addresses.
+Real-Life Example
+Imagine a classroom where the teacher wants to give a paper to a specific student.
+Instead of giving it to every student, the teacher gives it directly to the correct student.
+Similarly, a switch sends data only to the intended device.
+How It Works
+Suppose:
+•	PC1 wants to send data to PC3. 
+•	The switch checks PC3's MAC address. 
+•	It forwards the data only to PC3. 
+Functions of a Switch
+•	Connects devices within a LAN 
+•	Uses MAC addresses 
+•	Reduces network traffic 
+•	Improves network performance 
+Diagram
+        Switch
+       /  |   \
+     PC1 PC2  PC3
+Advantages
+✔ Fast communication
+✔ Reduces collisions
+✔ Efficient data transmission
+Disadvantages
+✘ Cannot connect different networks directly
+✘ More expensive than hubs
+________________________________________
+Router vs Switch
+Feature	Router	Switch
+Works On	Network Layer (Layer 3)	Data Link Layer (Layer 2)
+Uses	IP Address	MAC Address
+Purpose	Connects Networks	Connects Devices
+Example	Home Wi-Fi Router	Office Network Switch
+Internet Access	Yes	No (alone)
+________________________________________
+Real-Life Scenario
+Suppose you are in a college computer lab.
+Step 1: Switch
+All computers in the lab are connected to a Switch.
+PC1
+  \
+PC2 ---- Switch
+  /
+PC3
+The switch allows PCs to communicate with each other.
+Step 2: Router
+The switch is connected to a Router.
+PCs → Switch → Router → Internet
+The router provides Internet access to all computers.
+________________________________________
+Easy Memory Trick
+Switch = Inside a Building 🏢
+•	Connects computers in the same network 
+•	Uses MAC Address 
+Router = Between Networks 🌍
+•	Connects different networks 
+•	Uses IP Address 
+Interview Question
+Q: Why do we need both a switch and a router?
+Answer:
+A switch connects devices within a local network (LAN), while a router connects that network to other networks such as the Internet. Therefore, both are needed for local communication and Internet access. ✅
+ 
+
+3. Data Units in Networking
+When data travels from one device to another over a network, it is divided into smaller units. Different layers of the OSI model use different names for these units.
+For your syllabus, the two important data units are:
+•	Segment (Transport Layer) 
+•	Packet (Network Layer) 
+Segment (Data Unit in Networking)
+A Segment is the data unit used at the Transport Layer (Layer 4) of the OSI Model.
+When data is sent from one device to another, the Transport Layer breaks the data into smaller pieces called segments so that it can be transmitted efficiently and reliably.
+________________________________________
+Real-Life Example
+Imagine you want to send a 100-page book to your friend.
+Instead of sending the entire book as one package, you divide it into several smaller parcels:
+•	Parcel 1 → Pages 1–25 
+•	Parcel 2 → Pages 26–50 
+•	Parcel 3 → Pages 51–75 
+•	Parcel 4 → Pages 76–100 
+Each parcel has:
+•	Sender address 
+•	Receiver address 
+•	Parcel number 
+Similarly, large data is divided into segments before being sent over a network.
+________________________________________
+How Segment Works
+Suppose you send a WhatsApp message:
+"Hello, How are you?"
+Step 1: Application Layer
+Creates the message.
+Step 2: Transport Layer
+Breaks the message into segments.
+Step 3: Each Segment Contains
+•	Source Port Number 
+•	Destination Port Number 
+•	Sequence Number 
+•	Actual Data 
+Step 4: Segments are sent through the network.
+Step 5: At the receiver's side
+The Transport Layer reassembles all segments into the original message.
+________________________________________
+Structure of a Segment
++--------------------+
+| Source Port        |
++--------------------+
+| Destination Port   |
++--------------------+
+| Sequence Number    |
++--------------------+
+| Data               |
++--------------------+
+Important Fields
+1. Source Port
+Identifies the sending application.
+Example:
+•	Chrome Browser = Port 5000 
+2. Destination Port
+Identifies the receiving application.
+Example:
+•	HTTP = Port 80 
+•	HTTPS = Port 443 
+3. Sequence Number
+Helps arrange segments in the correct order.
+4. Data
+The actual information being transmitted.
+________________________________________
+Why Segments Are Needed
+1. Reliability
+If one segment is lost, only that segment needs to be resent.
+2. Efficient Transmission
+Large files can be transmitted in manageable pieces.
+3. Error Detection
+The receiver can detect missing or corrupted segments.
+4. Proper Ordering
+Segments may take different routes, but sequence numbers ensure correct reassembly.
+________________________________________
+Segment in TCP
+TCP (Transmission Control Protocol) uses segments.
+Features:
+•	Reliable communication 
+•	Error checking 
+•	Acknowledgments 
+•	Retransmission of lost segments 
+Example:
+•	Web browsing 
+•	Email 
+•	Online banking 
+________________________________________
+Data Encapsulation Process
+As data moves through the OSI Model, its name changes:
+Application Layer     → Data
+Transport Layer       → Segment
+Network Layer         → Packet
+Data Link Layer       → Frame
+Physical Layer        → Bits
+Easy Example
+When opening Google:
+Data
+  ↓
+Segment
+  ↓
+Packet
+  ↓
+Frame
+  ↓
+Bits
+________________________________________
+Interview Questions
+Q1. What is a Segment?
+A Segment is the data unit of the Transport Layer used to divide large data into smaller parts for transmission.
+Q2. Which protocol uses Segments?
+TCP uses segments.
+Q3. Why are sequence numbers used in segments?
+They help the receiver arrange segments in the correct order.
+Q4. Which OSI layer uses segments?
+Transport Layer (Layer 4).
+________________________________________
+Memory Trick
+📄 Data = Complete document
+📦 Segment = Small parcel of that document
+🌐 Packet = Segment with IP addresses attached
+So:
+Data → Segment → Packet → Frame → Bits ✅
+2. Packet
+A Packet is the data unit used at the Network Layer (Layer 3) of the OSI Model.
+What is a Packet?
+After the Transport Layer creates segments, the Network Layer adds IP address information.
+Now the segment becomes a packet.
+Each packet contains:
+•	Source IP Address 
+•	Destination IP Address 
+•	Data 
+Real-Life Example
+Think of sending a parcel through a courier service.
+The parcel contains:
+•	Sender's address 
+•	Receiver's address 
+•	Contents 
+Similarly, a packet contains:
+•	Source IP 
+•	Destination IP 
+•	Data 
+Example
+When you open Google:
+1.	Your computer creates a request. 
+2.	The Transport Layer creates segments. 
+3.	The Network Layer adds IP addresses. 
+4.	The segment becomes a packet. 
+5.	Routers use the IP address to send it to Google. 
+Why Packets are Needed?
+✔ Routing across networks
+✔ Finding the destination device
+✔ Efficient data transfer over the Internet
+________________________________________
+Real-Life Journey of Data
+Suppose you send a WhatsApp message:
+Step 1: Application Layer
+Message:
+Hello Friend!
+Step 2: Transport Layer
+Message is divided into Segments.
+Segment 1
+Segment 2
+Segment 3
+Step 3: Network Layer
+IP addresses are added.
+Packet 1
+Packet 2
+Packet 3
+Step 4: Router
+Routers read packet IP addresses and forward them.
+Step 5: Receiver
+Packets arrive and are converted back into segments and then into the original message.
+________________________________________
+Segment vs Packet
+Feature	Segment	Packet
+OSI Layer	Transport Layer (L4)	Network Layer (L3)
+Protocol	TCP	IP
+Contains	Port Numbers	IP Addresses
+Purpose	End-to-end communication	Routing between networks
+Example	Parts of a PDF file	Internet data sent through routers
+________________________________________
+Easy Memory Trick
+📦 Segment = Data + Port Numbers
+📮 Packet = Segment + IP Addresses
+Formula
+Application Data
+       ↓
+Segment (Transport Layer)
+       ↓
+Packet (Network Layer)
+       ↓
+Frame (Data Link Layer)
+       ↓
+Bits (Physical Layer)
+Interview Question
+Q: What is the difference between a Segment and a Packet?
+Answer:
+A Segment is the data unit of the Transport Layer and contains port numbers, while a Packet is the data unit of the Network Layer and contains IP addresses used for routing data across networks. ✅
+
+4. Addressing in Computer Networks
+Addressing is the process of uniquely identifying devices in a network so that data can be sent to the correct destination.
+Just like every house has an address for receiving letters, every device on a network has addresses for receiving data.
+There are two main types of addresses:
+1.	IP Address (Logical Address) 
+2.	MAC Address (Physical Address) 
+________________________________________
+1. IP Address (Internet Protocol Address)
+An IP Address is a unique logical address assigned to a device connected to a network.
+It helps identify a device and its location on the network.
+Real-Life Example
+Imagine you want to send a parcel to your friend.
+You need:
+•	House Number 
+•	Street Name 
+•	City 
+•	State 
+Similarly, on the Internet, data needs an IP address to find the destination device.
+Example IP Addresses
+IPv4
+192.168.1.10
+172.16.0.5
+8.8.8.8
+IPv6
+2001:0db8:85a3::8a2e:0370:7334
+________________________________________
+Types of IP Addresses
+IPv4 (Internet Protocol Version 4)
+•	32-bit address 
+•	Written in decimal format 
+•	Consists of 4 octets 
+Example:
+192.168.1.1
+IPv6 (Internet Protocol Version 6)
+•	128-bit address 
+•	Supports a huge number of devices 
+•	Developed because IPv4 addresses were running out 
+Example:
+2001:db8::1
+________________________________________
+Functions of IP Address
+✔ Identifies a device on a network
+✔ Helps route packets across networks
+✔ Enables Internet communication
+________________________________________
+Real-Life Example
+When you visit Google:
+1.	You type www.google.com 
+2.	DNS converts it to an IP address. 
+3.	Your computer sends packets to Google's IP address. 
+4.	Google's server responds. 
+Without IP addresses, Internet communication would not be possible.
+________________________________________
+2. MAC Address (Media Access Control Address)
+A MAC Address is a unique physical address assigned to a Network Interface Card (NIC) by the manufacturer.
+It identifies a device within a local network.
+________________________________________
+Real-Life Example
+Imagine a school where every student has:
+•	School Address → Similar to IP Address 
+•	Roll Number → Similar to MAC Address 
+The roll number uniquely identifies a student inside the school.
+Similarly, a MAC address uniquely identifies a device inside a network.
+________________________________________
+Example MAC Address
+00:1A:2B:3C:4D:5E
+or
+A4:5E:60:9B:12:FF
+________________________________________
+Characteristics
+•	48-bit address 
+•	Permanently assigned by manufacturer 
+•	Stored in Network Interface Card (NIC) 
+•	Operates at the Data Link Layer 
+________________________________________
+Functions of MAC Address
+✔ Identifies devices in a LAN
+✔ Used by switches to forward data
+✔ Ensures data reaches the correct device
+________________________________________
+Real-Life Scenario
+Suppose a college computer lab has:
+PC1
+PC2
+PC3
+Switch
+Step 1
+PC1 wants to send data to PC3.
+Step 2
+The switch checks PC3's MAC address.
+Step 3
+The switch forwards data directly to PC3.
+Here, the MAC address helps identify the exact device.
+________________________________________
+How IP and MAC Work Together
+Suppose you want to open Google.
+Step 1
+Your computer knows Google's IP address.
+Google = 142.250.xx.xx
+Step 2
+The packet travels through routers using IP addresses.
+Step 3
+When the packet reaches the local network, MAC addresses are used to deliver it to the correct device.
+________________________________________
+Real-Life Analogy
+Imagine sending a parcel:
+IP Address = Home Address
+House No. 25
+Sector 10
+Delhi
+India
+Used to reach the correct location.
+MAC Address = Person's Name
+Rahul Sharma
+Used to identify the exact person at that location.
+________________________________________
+IP Address vs MAC Address
+Feature	IP Address	MAC Address
+Full Form	Internet Protocol Address	Media Access Control Address
+Type	Logical Address	Physical Address
+Assigned By	Network Administrator/ISP/Router	Manufacturer
+Changes?	Can Change	Usually Fixed
+Layer	Network Layer (Layer 3)	Data Link Layer (Layer 2)
+Used By	Routers	Switches
+Example	192.168.1.10	00:1A:2B:3C:4D:5E
+________________________________________
+Easy Memory Trick
+🌍 IP Address = Where the device is located
+🏷️ MAC Address = Who the device is
+Example
+IP Address
+192.168.1.100
+MAC Address
+A4:5E:60:9B:12:FF
+________________________________________
+Interview Question
+Q: Why do we need both IP and MAC addresses?
+Answer:
+IP addresses help routers find the destination network across the Internet, while MAC addresses help switches find the exact device within a local network. Both are required for successful data communication. ✅
+5. Flow of Data on Google/Internet
+When you type www.google.com in your browser and press Enter, many networking processes happen within a few milliseconds to display Google's webpage.
+Let's understand the complete journey of data with a real-life example.
+________________________________________
+Real-Life Example: Sending a Letter
+Imagine you want to send a letter to a friend.
+1.	You write your friend's name. 
+2.	You find their address. 
+3.	The letter goes through: 
+o	Local Post Office 
+o	Regional Post Office 
+o	National Postal Network 
+4.	It reaches your friend's house. 
+5.	Your friend sends a reply back. 
+The Internet works in a similar way.
+________________________________________
+Step-by-Step Flow of Data
+Step 1: User Enters URL
+The user types:
+www.google.com
+into the browser.
+What Happens?
+The browser understands that you want to visit Google's website.
+________________________________________
+Step 2: Browser Sends DNS Request
+Computers do not understand domain names like:
+www.google.com
+They understand only IP addresses.
+Therefore, the browser asks a DNS server:
+"What is the IP address of Google?"
+________________________________________
+Step 3: DNS Converts Domain Name into IP Address
+The DNS (Domain Name System) acts like a phonebook.
+Real-Life Example
+Suppose you know your friend's name:
+Rahul Sharma
+but not his phone number.
+You search in your contacts.
+Similarly:
+www.google.com
+is converted into something like:
+142.250.183.206
+(Actual IP may vary.)
+Now the browser knows where Google is located.
+________________________________________
+Step 4: Data Travels Through Network Devices
+The request now travels through different networking devices.
+Computer
+   ↓
+Switch
+   ↓
+Router
+   ↓
+ISP
+   ↓
+Internet
+   ↓
+Google Server
+________________________________________
+A. Computer
+Your computer creates a request packet.
+Example:
+Please send Google's homepage.
+________________________________________
+B. Switch
+The switch checks the MAC address and forwards data within the local network.
+Real-Life Example
+Like a classroom monitor delivering a message to the correct student.
+________________________________________
+C. Router
+The router receives the packet and decides the best route to reach Google.
+Real-Life Example
+Like Google Maps choosing the shortest route to a destination.
+________________________________________
+D. ISP (Internet Service Provider)
+Your ISP provides access to the Internet.
+Examples:
+•	Jio 
+•	Airtel 
+•	BSNL 
+Real-Life Example
+ISP is like the highway connecting your city to the rest of the country.
+________________________________________
+E. Internet
+The packet passes through many routers across the world.
+Each router checks the destination IP address and forwards the packet.
+________________________________________
+F. Google Server
+Finally, the request reaches Google's server.
+The server processes:
+User wants Google Homepage
+and prepares a response.
+________________________________________
+Step 5: Google Server Sends Response
+Google sends back:
+•	HTML 
+•	CSS 
+•	JavaScript 
+•	Images 
+These are divided into packets and sent back through:
+Google Server
+   ↓
+Internet
+   ↓
+ISP
+   ↓
+Router
+   ↓
+Switch
+   ↓
+Computer
+________________________________________
+Step 6: Browser Displays Webpage
+The browser receives all packets.
+It:
+1.	Reassembles the data. 
+2.	Processes HTML, CSS, and JavaScript. 
+3.	Displays the Google homepage. 
+Result:
+Google Search Page Appears
+________________________________________
+Complete Flow Diagram
+User
+  ↓
+Browser
+  ↓
+DNS Server
+  ↓
+Switch
+  ↓
+Router
+  ↓
+ISP
+  ↓
+Internet
+  ↓
+Google Server
+  ↓
+Internet
+  ↓
+ISP
+  ↓
+Router
+  ↓
+Switch
+  ↓
+Browser
+  ↓
+Google Homepage Displayed
+________________________________________
+Which Device Does What?
+Device	Function
+Computer	Creates request
+DNS Server	Converts domain name to IP
+Switch	Uses MAC address inside LAN
+Router	Uses IP address to route packets
+ISP	Provides Internet access
+Internet	Transfers packets globally
+Google Server	Processes request and sends response
+________________________________________
+Easy Story to Remember
+Suppose you want to order food online.
+DNS
+Finds the restaurant's address.
+Switch
+Delivers your order request inside your building.
+Router
+Sends the request to the correct city.
+ISP
+Provides the road to travel.
+Internet
+Acts as highways connecting cities.
+Google Server
+Acts like the restaurant preparing your order.
+Response
+Food comes back through the same route to your home.
+________________________________________
+Interview Question
+Q: What happens when you type www.google.com in a browser?
+Answer:
+The browser sends a DNS request to obtain Google's IP address. The request packet then travels through the switch, router, ISP, and Internet to Google's server. The server processes the request and sends a response back through the same path. Finally, the browser renders and displays the Google webpage. ✅
+ 
+
+6. OSI Model (Open Systems Interconnection Model)
+The OSI Model is a conceptual framework that explains how data travels from one computer to another through a network.
+It divides the communication process into 7 layers, where each layer performs a specific function.
+Why Do We Need the OSI Model?
+•	Standardizes network communication 
+•	Makes troubleshooting easier 
+•	Helps different devices communicate 
+•	Simplifies network design 
+________________________________________
+Easy Real-Life Example: Sending a Letter 📩
+Imagine you want to send a letter to your friend.
+1.	Write the message → Application Layer 
+2.	Translate/compress it → Presentation Layer 
+3.	Start communication → Session Layer 
+4.	Divide into parts → Transport Layer 
+5.	Add destination address → Network Layer 
+6.	Put in an envelope → Data Link Layer 
+7.	Physically deliver it → Physical Layer 
+________________________________________
+7 Layers of the OSI Model
+Application
+Presentation
+Session
+Transport
+Network
+Data Link
+Physical
+Memory Trick
+👉 "All People Seem To Need Data Processing"
+Layer	Word
+Application	All
+Presentation	People
+Session	Seem
+Transport	To
+Network	Need
+Data Link	Data
+Physical	Processing
+________________________________________
+Layer 7: Application Layer
+The Application Layer is the layer closest to the user.
+It provides network services directly to applications.
+Functions
+•	User interaction 
+•	Email services 
+•	Web browsing 
+•	File transfer 
+Protocols
+•	HTTP 
+•	HTTPS 
+•	FTP 
+•	DNS 
+•	SMTP 
+Real-Life Example
+When you open Google in Chrome, you are interacting with the Application Layer.
+________________________________________
+Layer 6: Presentation Layer
+The Presentation Layer handles the format of data.
+Functions
+•	Data Translation 
+•	Encryption 
+•	Decryption 
+•	Compression 
+Real-Life Example
+Suppose you send a secret message.
+Before sending:
+•	It is encrypted. 
+After receiving:
+•	It is decrypted. 
+This work is done by the Presentation Layer.
+________________________________________
+Layer 5: Session Layer
+The Session Layer establishes, manages, and terminates communication sessions.
+Functions
+•	Session establishment 
+•	Session maintenance 
+•	Session termination 
+Real-Life Example
+When you join a Zoom meeting:
+•	Session starts 
+•	Session remains active 
+•	Session ends when you leave 
+________________________________________
+Layer 4: Transport Layer
+The Transport Layer ensures reliable delivery of data.
+Functions
+•	Segmentation 
+•	Flow Control 
+•	Error Detection 
+•	Error Recovery 
+Protocols
+•	TCP 
+•	UDP 
+Data Unit
+Segment
+Real-Life Example
+Imagine a 100-page book.
+Instead of sending it as one large package, you divide it into smaller chapters.
+These chapters are like segments.
+________________________________________
+Layer 3: Network Layer
+The Network Layer is responsible for routing data from source to destination.
+Functions
+•	Routing 
+•	Logical Addressing 
+•	Path Selection 
+Protocol
+•	IP 
+Data Unit
+Packet
+Real-Life Example
+Google Maps finds the best route from Delhi to Mumbai.
+Similarly, the Network Layer finds the best path for packets.
+________________________________________
+Layer 2: Data Link Layer
+The Data Link Layer ensures communication between devices on the same network.
+Functions
+•	MAC Addressing 
+•	Error Detection 
+•	Frame Transmission 
+Data Unit
+Frame
+Real-Life Example
+In a classroom, the teacher gives a paper to a specific student using their roll number.
+The roll number is similar to a MAC Address.
+________________________________________
+Layer 1: Physical Layer
+The Physical Layer is responsible for transmitting raw bits through cables, radio waves, or fiber optics.
+Functions
+•	Physical transmission 
+•	Electrical signals 
+•	Network hardware 
+Data Unit
+Bits
+Devices
+•	Cables 
+•	Hubs 
+•	Connectors 
+•	Fiber Optics 
+Real-Life Example
+Roads and highways that physically transport vehicles are similar to the Physical Layer.
+________________________________________
+Data Flow Through OSI Model
+Suppose you send:
+Hello Friend!
+Sender Side
+Application Layer
+      ↓
+Presentation Layer
+      ↓
+Session Layer
+      ↓
+Transport Layer (Segment)
+      ↓
+Network Layer (Packet)
+      ↓
+Data Link Layer (Frame)
+      ↓
+Physical Layer (Bits)
+Receiver Side
+Bits
+  ↑
+Frame
+  ↑
+Packet
+  ↑
+Segment
+  ↑
+Application Data
+________________________________________
+OSI Layers and Data Units
+Layer	Data Unit
+Application	Data
+Presentation	Data
+Session	Data
+Transport	Segment
+Network	Packet
+Data Link	Frame
+Physical	Bits
+________________________________________
+Real-Life Example: Opening Google
+Layer	What Happens
+Application	User enters www.google.com
+Presentation	Data encrypted using HTTPS
+Session	Browser session established
+Transport	Data divided into segments
+Network	IP addresses added
+Data Link	MAC addresses added
+Physical	Bits sent through cable/Wi-Fi
+________________________________________
+OSI Model vs Real Life Postal System
+OSI Layer	Postal System Equivalent
+Application	Writing the letter
+Presentation	Translating/Encrypting
+Session	Starting communication
+Transport	Dividing letter into pages
+Network	Writing destination address
+Data Link	Putting in envelope
+Physical	Delivering through roads
+________________________________________
+Interview Question
+Q: What is the OSI Model?
+Answer:
+The OSI (Open Systems Interconnection) Model is a 7-layer reference model that describes how data is transmitted between devices over a network. Each layer performs specific functions such as application services, encryption, session management, reliable transport, routing, addressing, and physical transmission of data. ✅
+Key Point to Remember
+7 Layers (Top to Bottom):
+Application
+Presentation
+Session
+Transport
+Network
+Data Link
+Physical
+Data Units:
+Data → Segment → Packet → Frame → Bits
+
+7. Cryptography Basics
+Cryptography is the science of protecting information by converting it into a secure form so that unauthorized people cannot read it.
+It is widely used in:
+•	Online Banking 💳 
+•	WhatsApp Messages 📱 
+•	HTTPS Websites 🔒 
+•	Email Security 📧 
+•	Digital Signatures ✍️ 
+________________________________________
+Why is Cryptography Needed?
+Suppose you send your ATM PIN:
+1234
+If a hacker intercepts it, they can read it.
+Using cryptography:
+X7@K9#P
+The original data becomes unreadable to attackers.
+Only the authorized receiver can convert it back to the original message.
+________________________________________
+Important Terms
+Plaintext
+Original readable data.
+Example:
+Hello Rakshit
+________________________________________
+Encryption
+Process of converting plaintext into unreadable form.
+Example:
+A7$X9#P
+________________________________________
+Ciphertext
+Encrypted unreadable data.
+Example:
+A7$X9#P
+________________________________________
+Decryption
+Converting ciphertext back into original data.
+Example:
+Hello Rakshit
+________________________________________
+Cryptography Process
+Plaintext
+    ↓
+Encryption
+    ↓
+Ciphertext
+    ↓
+Decryption
+    ↓
+Plaintext
+________________________________________
+1. Symmetric Key Cryptography
+In Symmetric Key Cryptography, the same key is used for both encryption and decryption.
+How It Works
+Sender
+Message + Secret Key
+       ↓
+Encryption
+       ↓
+Ciphertext
+Receiver
+Ciphertext + Same Secret Key
+           ↓
+Decryption
+           ↓
+Original Message
+________________________________________
+Real-Life Example
+Imagine a locker.
+•	You lock it with a key. 
+•	The receiver uses the same key to open it. 
+Lock Key = Unlock Key
+This is Symmetric Encryption.
+________________________________________
+Example
+Suppose:
+Message = HELLO
+Key = 123
+Sender encrypts the message using key 123.
+Receiver decrypts using the same key 123.
+________________________________________
+Advantages
+✔ Fast encryption and decryption
+✔ Less computational power required
+✔ Efficient for large amounts of data
+________________________________________
+Disadvantages
+❌ Key Distribution Problem
+The sender and receiver must securely share the secret key.
+If a hacker gets the key, all communication becomes insecure.
+________________________________________
+Real-Life Use Cases
+•	Wi-Fi Security 
+•	File Encryption 
+•	Disk Encryption 
+________________________________________
+Examples
+AES (Advanced Encryption Standard)
+•	Most widely used encryption algorithm 
+•	Used in HTTPS, VPNs, Banking 
+DES (Data Encryption Standard)
+•	Older encryption algorithm 
+•	Less secure today 
+________________________________________
+Symmetric Encryption Diagram
+Secret Key
+     ↓
+Sender → Encrypt → Ciphertext
+                      ↓
+Receiver ← Decrypt ← Same Secret Key
+________________________________________
+2. Asymmetric Key Cryptography
+In Asymmetric Key Cryptography, two different keys are used:
+1.	Public Key 
+2.	Private Key 
+________________________________________
+Public Key
+•	Shared with everyone 
+•	Used for encryption 
+________________________________________
+Private Key
+•	Kept secret 
+•	Used for decryption 
+________________________________________
+How It Works
+Sender
+Uses the receiver's Public Key.
+Message
+   ↓
+Encrypt using Public Key
+   ↓
+Ciphertext
+Receiver
+Uses Private Key.
+Ciphertext
+    ↓
+Decrypt using Private Key
+    ↓
+Original Message
+________________________________________
+Real-Life Example
+Imagine a mailbox.
+Public Key
+Anyone can put letters into the mailbox.
+Private Key
+Only the owner has the key to open it.
+Everyone can send
+Only owner can read
+This is Asymmetric Encryption.
+________________________________________
+Advantages
+✔ More secure
+✔ No need to share private key
+✔ Supports digital signatures
+✔ Used in secure online communication
+________________________________________
+Disadvantages
+❌ Slower than symmetric encryption
+❌ Requires more processing power
+________________________________________
+Real-Life Use Cases
+•	HTTPS Websites 
+•	SSL/TLS Security 
+•	Digital Signatures 
+•	Secure Email 
+________________________________________
+Examples
+RSA (Rivest-Shamir-Adleman)
+One of the most popular public-key algorithms.
+Used in:
+•	HTTPS 
+•	Digital Certificates 
+•	Secure Login Systems 
+ECC (Elliptic Curve Cryptography)
+Modern encryption technique.
+Advantages:
+•	Smaller key sizes 
+•	Faster performance 
+•	Strong security 
+Used in:
+•	Mobile Devices 
+•	Cryptocurrency 
+•	Modern HTTPS 
+________________________________________
+Real-Life Example: WhatsApp
+When you send a message:
+Step 1
+Asymmetric Encryption is used to securely exchange keys.
+Public Key
+Private Key
+Step 2
+Symmetric Encryption is then used for actual messaging because it is faster.
+AES Encryption
+This combination provides both security and speed.
+________________________________________
+Symmetric vs Asymmetric Cryptography
+Feature	Symmetric	Asymmetric
+Keys Used	One Key	Two Keys
+Encryption Speed	Fast	Slow
+Security	Good	Very High
+Key Sharing	Required	Not Required
+Suitable For	Large Data	Secure Key Exchange
+Examples	AES, DES	RSA, ECC
+________________________________________
+Easy Memory Trick
+Symmetric
+🔑 One Key
+Lock = Unlock
+Example:
+•	House Key 
+•	Locker Key 
+________________________________________
+Asymmetric
+🔑🔑 Two Keys
+Public Key
+Private Key
+Example:
+•	Mailbox 
+•	Digital Signature 
+________________________________________
+Real-Life Banking Example
+When you open your bank website:
+1.	Browser receives the bank's Public Key. 
+2.	A secure connection is established using RSA/ECC. 
+3.	A secret session key is exchanged. 
+4.	Actual communication uses AES because it is faster. 
+5.	Your banking data remains secure. 
+________________________________________
+Interview Question
+Q: What is the difference between Symmetric and Asymmetric Encryption?
+Answer:
+Symmetric Encryption uses the same key for encryption and decryption and is faster but suffers from key distribution issues. Asymmetric Encryption uses a public key and a private key, provides higher security and digital signatures, but is slower than symmetric encryption. ✅
+Quick Revision
+Symmetric → One Key → Fast → AES, DES
+
+Asymmetric → Two Keys → Secure → RSA, ECC
+🔒 Modern systems like HTTPS, online banking, and WhatsApp use both symmetric and asymmetric cryptography together for maximum security and performance.
+ 
+
+8. Networking Protocols and Concepts
+A Protocol is a set of rules that defines how devices communicate over a network.
+Real-Life Example
+Imagine two people talking on a phone.
+For communication to happen:
+•	Both must speak a common language. 
+•	Follow communication rules. 
+Similarly, computers use protocols to communicate with each other.
+________________________________________
+1. MAC (Media Access Control)
+MAC (Media Access Control) is responsible for identifying devices within a local network using MAC addresses.
+It operates at the Data Link Layer (Layer 2) of the OSI Model.
+________________________________________
+Features
+✔ Hardware Addressing
+✔ Unique MAC Address for every device
+✔ Data Link Layer operation
+✔ Used by Switches
+________________________________________
+Real-Life Example
+Imagine a classroom.
+Every student has a unique roll number.
+Teacher:
+Roll No. 25 → Rahul
+Roll No. 30 → Aman
+The teacher uses roll numbers to identify students.
+Similarly, switches use MAC addresses to identify devices.
+________________________________________
+Example MAC Address
+00:1A:2B:3C:4D:5E
+________________________________________
+2. TCP (Transmission Control Protocol)
+TCP is a connection-oriented and reliable transport layer protocol.
+Before sending data, TCP establishes a connection between sender and receiver.
+________________________________________
+Features
+✔ Error Checking
+✔ Retransmission of lost packets
+✔ Flow Control
+✔ Ordered Delivery
+✔ Reliable Communication
+________________________________________
+Real-Life Example
+Suppose you order a 10-page document.
+The courier:
+1.	Numbers each page. 
+2.	Checks if any page is missing. 
+3.	Resends missing pages. 
+This is exactly how TCP works.
+________________________________________
+How TCP Works
+Step 1
+Connection Establishment
+Sender → Receiver
+Step 2
+Data Transfer
+Packet 1
+Packet 2
+Packet 3
+Step 3
+Acknowledgment
+Received Successfully
+Step 4
+Lost Packet?
+Resend Packet
+________________________________________
+Applications
+Web Browsing
+HTTPS
+HTTP
+Email
+SMTP
+POP3
+IMAP
+File Transfer
+FTP
+________________________________________
+3. UDP (User Datagram Protocol)
+UDP is a connectionless transport layer protocol.
+It sends data without establishing a connection.
+________________________________________
+Features
+✔ Faster than TCP
+✔ Low Latency
+✔ No Retransmission
+✔ No Error Recovery
+✔ Less Overhead
+________________________________________
+Real-Life Example
+Imagine watching a live cricket match.
+If one frame is lost:
+Frame 100 Missing
+You still continue watching.
+You don't wait for the missing frame.
+This is UDP behavior.
+________________________________________
+Applications
+Video Streaming
+YouTube Live
+Netflix Live
+Online Gaming
+BGMI
+Valorant
+Free Fire
+VoIP
+WhatsApp Call
+Zoom
+Google Meet
+________________________________________
+TCP vs UDP
+Feature	TCP	UDP
+Connection	Required	Not Required
+Reliability	High	Low
+Speed	Slower	Faster
+Error Recovery	Yes	No
+Packet Ordering	Yes	No
+Applications	Web, Email, FTP	Gaming, Streaming
+________________________________________
+4. DNS (Domain Name System)
+DNS converts domain names into IP addresses.
+________________________________________
+Why DNS?
+Humans remember names easily.
+Computers understand IP addresses.
+Example
+google.com
+becomes
+142.250.x.x
+________________________________________
+Real-Life Example
+DNS is like a phonebook.
+Suppose you know:
+Rahul Sharma
+but not his phone number.
+You search the phonebook.
+Similarly DNS finds the IP address.
+________________________________________
+Benefits
+✔ Easy website access
+✔ No need to remember IP addresses
+✔ Faster navigation
+________________________________________
+DNS Process
+google.com
+      ↓
+DNS Server
+      ↓
+142.250.x.x
+      ↓
+Google Server
+________________________________________
+5. FTP (File Transfer Protocol)
+FTP is used to transfer files between computers over a network.
+________________________________________
+Operations
+Upload
+Local Computer
+      ↓
+Server
+Download
+Server
+      ↓
+Local Computer
+File Management
+•	Create files 
+•	Delete files 
+•	Rename files 
+________________________________________
+Real-Life Example
+Suppose a website developer uploads website files to a web server.
+FTP performs this transfer.
+________________________________________
+Port Number
+Port 21
+________________________________________
+Applications
+•	Website Hosting 
+•	File Sharing 
+•	Backup Systems 
+________________________________________
+6. HTTP (HyperText Transfer Protocol)
+HTTP is the protocol used for transferring web pages between browsers and web servers.
+________________________________________
+Features
+✔ Application Layer Protocol
+✔ Stateless Protocol
+✔ Fast Communication
+________________________________________
+What is Stateless?
+Each request is independent.
+Example:
+Request 1
+HTTP forgets it after sending the response.
+________________________________________
+Real-Life Example
+You ask a shopkeeper:
+One Pen Please
+You leave.
+Next time:
+One Notebook Please
+The shopkeeper treats it as a new request.
+Similarly HTTP treats each request independently.
+________________________________________
+Port Number
+Port 80
+________________________________________
+Example
+Browser
+    ↓
+HTTP Request
+    ↓
+Web Server
+    ↓
+HTTP Response
+________________________________________
+7. TLS (Transport Layer Security)
+TLS provides secure communication over a network.
+It protects data from hackers.
+________________________________________
+Features
+✔ Encryption
+✔ Authentication
+✔ Data Integrity
+________________________________________
+Real-Life Example
+Imagine sending a letter inside a locked box.
+Only the receiver has the key.
+Even if someone intercepts it, they cannot read it.
+This is TLS.
+________________________________________
+What TLS Provides
+Encryption
+Protects confidentiality.
+Authentication
+Verifies the server.
+Integrity
+Ensures data isn't modified.
+________________________________________
+8. HTTPS (HyperText Transfer Protocol Secure)
+HTTPS is simply:
+HTTP + TLS
+It is the secure version of HTTP.
+________________________________________
+Real-Life Example
+HTTP
+Postcard
+Anyone can read it.
+HTTPS
+Sealed Envelope
+Only intended receiver can read it.
+________________________________________
+Benefits
+✔ Secure Browsing
+✔ Data Confidentiality
+✔ Protection Against Hackers
+✔ Secure Online Payments
+✔ Secure Login Credentials
+________________________________________
+Port Number
+Port 443
+________________________________________
+HTTP vs HTTPS
+Feature	HTTP	HTTPS
+Security	No	Yes
+Encryption	No	Yes
+Port	80	443
+Safe for Passwords	No	Yes
+Uses TLS	No	Yes
+________________________________________
+Real-Life Example: Opening Google
+Step 1
+Type:
+www.google.com
+Step 2
+DNS finds Google's IP address.
+Step 3
+TCP establishes connection.
+Step 4
+TLS creates a secure channel.
+Step 5
+HTTPS sends the request securely.
+Step 6
+Google responds.
+Step 7
+Webpage appears in browser.
+________________________________________
+Quick Revision Table
+Protocol	Full Form	Port	Main Purpose
+MAC	Media Access Control	-	Device Identification
+TCP	Transmission Control Protocol	-	Reliable Communication
+UDP	User Datagram Protocol	-	Fast Communication
+DNS	Domain Name System	53	Name to IP Conversion
+FTP	File Transfer Protocol	21	File Transfer
+HTTP	HyperText Transfer Protocol	80	Web Communication
+TLS	Transport Layer Security	-	Secure Communication
+HTTPS	HTTP + TLS	443	Secure Web Browsing
+________________________________________
+Interview Question
+Q: Why is HTTPS more secure than HTTP?
+Answer:
+HTTPS uses TLS encryption to protect data during transmission, ensuring confidentiality, authentication, and integrity. HTTP sends data in plain text, making it vulnerable to interception by attackers. ✅
+
+9. Remote Access and Connectivity Tools
+Remote access tools allow users to connect to and control another computer or server over a network without being physically present.
+Real-Life Example
+Imagine your college server is located in another city.
+Instead of traveling there, you can remotely access and manage it from your laptop using tools like PuTTY, SSH, or TELNET.
+________________________________________
+1. PuTTY
+PuTTY is a free and open-source terminal emulator used to connect to remote systems.
+It provides a graphical interface for establishing remote connections.
+________________________________________
+Features
+✔ SSH Support
+✔ Telnet Support
+✔ Serial Communication
+✔ Easy-to-use Interface
+✔ Lightweight Software
+________________________________________
+Real-Life Example
+Suppose you are a network administrator.
+A server is located in Delhi, but you are in Haryana.
+Using PuTTY, you can remotely log into the server and execute commands as if you were sitting in front of it.
+________________________________________
+Uses
+Remote Server Management
+Laptop
+   ↓
+PuTTY
+   ↓
+Remote Server
+Network Administration
+•	Monitor servers 
+•	Configure network devices 
+•	Troubleshoot issues 
+Router and Switch Configuration
+Network engineers often use PuTTY to configure routers and switches.
+________________________________________
+How PuTTY Works
+1.	Open PuTTY. 
+2.	Enter Server IP Address. 
+3.	Choose Connection Type: 
+o	SSH 
+o	Telnet 
+o	Serial 
+4.	Click Open. 
+5.	Login using username and password. 
+________________________________________
+Example
+Host Name: 192.168.1.10
+Port: 22
+Connection Type: SSH
+________________________________________
+2. SSH (Secure Shell)
+SSH (Secure Shell) is a secure network protocol used for remote login and command execution.
+It is the most commonly used protocol for managing Linux servers.
+________________________________________
+Why SSH?
+When data travels over a network, hackers may try to intercept it.
+SSH protects communication using encryption.
+________________________________________
+Features
+✔ Encryption
+✔ Authentication
+✔ Secure File Transfer
+✔ Remote Command Execution
+✔ Data Integrity
+________________________________________
+Port Number
+Port 22
+________________________________________
+Real-Life Example
+Imagine sending a letter in a locked box.
+Only the receiver has the key.
+Even if someone intercepts the box, they cannot read the contents.
+SSH works in the same way.
+________________________________________
+How SSH Works
+Step 1
+Client requests connection.
+Laptop → Server
+Step 2
+Authentication occurs.
+Username
+Password
+or
+SSH Key Pair
+Step 3
+Encrypted communication begins.
+Secure Channel Created
+________________________________________
+Uses
+Remote Administration
+Manage servers from anywhere.
+Secure File Transfer
+Using:
+SCP
+SFTP
+Cloud Server Management
+Examples:
+•	Linux Servers 
+•	Web Servers 
+•	Database Servers 
+________________________________________
+Advantages
+✔ Highly Secure
+✔ Encrypted Communication
+✔ Prevents Eavesdropping
+✔ Supports Key-Based Authentication
+________________________________________
+SSH Example
+Suppose your AWS or Linux server has:
+IP Address:
+192.168.1.100
+Command:
+ssh user@192.168.1.100
+After authentication, you can control the server remotely.
+________________________________________
+3. TELNET
+TELNET is a network protocol used for remote login and command-line access.
+It was widely used before SSH became popular.
+________________________________________
+Features
+✔ Command-Line Access
+✔ Remote Login
+✔ Simple Communication
+________________________________________
+Port Number
+Port 23
+________________________________________
+Real-Life Example
+Imagine talking loudly in a public place.
+Everyone around can hear your conversation.
+TELNET behaves similarly because data is transmitted without encryption.
+________________________________________
+How TELNET Works
+User
+   ↓
+TELNET Client
+   ↓
+Remote Server
+The user can execute commands remotely.
+________________________________________
+Example Command
+telnet 192.168.1.100
+________________________________________
+Uses
+Historically used for:
+•	Remote Login 
+•	Device Configuration 
+•	Network Testing 
+Today it is mostly used for troubleshooting and educational purposes.
+________________________________________
+Disadvantages
+❌ No Encryption
+❌ Passwords Sent in Plain Text
+❌ Vulnerable to Hackers
+❌ Not Recommended for Sensitive Data
+________________________________________
+Security Risk Example
+Suppose you login using:
+Username: admin
+Password: 123456
+A hacker monitoring the network can see:
+admin
+123456
+because TELNET sends data in plain text.
+________________________________________
+TELNET vs SSH
+Feature	TELNET	SSH
+Full Form	Telecommunication Network	Secure Shell
+Security	Low	High
+Encryption	No	Yes
+Port	23	22
+Authentication	Basic	Strong
+Data Protection	No	Yes
+Recommended Today	No	Yes
+________________________________________
+Real-Life Analogy
+TELNET
+Sending a postcard 📬
+Anyone can read it.
+________________________________________
+SSH
+Sending a sealed envelope 🔒
+Only the receiver can read it.
+________________________________________
+Complete Remote Access Flow
+Administrator Laptop
+          ↓
+        PuTTY
+          ↓
+        SSH
+          ↓
+Remote Linux Server
+What Happens?
+1.	PuTTY acts as the client software. 
+2.	SSH provides a secure connection. 
+3.	The administrator logs into the server. 
+4.	Commands are executed remotely. 
+________________________________________
+Quick Revision Table
+Tool/Protocol	Port	Purpose
+PuTTY	Depends on protocol	Terminal Emulator
+SSH	22	Secure Remote Access
+TELNET	23	Remote Access (Insecure)
+________________________________________
+Real-Life Scenario
+Suppose Google's server is in another country.
+A system administrator can:
+1.	Open PuTTY. 
+2.	Connect using SSH. 
+3.	Login securely. 
+4.	Update software. 
+5.	Restart services. 
+6.	Monitor server health. 
+All this can be done remotely without physically visiting the server.
+________________________________________
+Interview Question
+Q: Why is SSH preferred over TELNET?
+Answer:
+SSH encrypts all communication between the client and server, providing confidentiality, authentication, and integrity. TELNET sends data in plain text, making it vulnerable to interception and attacks. Therefore, SSH is the preferred and secure method for remote access. ✅
+Easy Memory Trick
+🔓 TELNET = No Encryption = Insecure
+🔒 SSH = Encryption = Secure
+💻 PuTTY = Tool Used to Connect Using SSH/TELNET
+Remember:
+PuTTY → Tool
+SSH → Secure Protocol
+TELNET → Insecure Protocol
+This completes the Remote Access and Connectivity Tools topic
